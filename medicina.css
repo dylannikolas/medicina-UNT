@@ -1,0 +1,25 @@
+/*
+ ═══════════════════════════════════════════════════════════════════
+  TEMA: MEDICINA HUMANA
+  themes/medicina.css
+
+  Para adaptar a otro programa:
+  1. Copiar este archivo → themes/[escuela].css
+  2. Cambiar SOLO --acento
+  3. Enlazar el nuevo archivo en el <head> del HTML
+ ═══════════════════════════════════════════════════════════════════
+
+  REFERENCIA DE ACENTOS POR ESCUELA:
+  Medicina Humana     → #0B6E8A  (azul-teal)
+  Agroindustrial      → #2D7A3A  (verde bosque)
+  Ambiental           → #4A7A2A  (verde oliva)
+  Farmacia            → #6B2FA0  (violeta)
+  Enfermería          → #C0392B  (rojo carmín)
+  Odontología         → #1A5276  (azul marino)
+  Psicología          → #884EA0  (púrpura)
+  Educación           → #B7950B  (dorado oscuro)
+*/
+
+:root {
+  --acento: #0B6E8A;
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "n1",
+    "tag": "Investigación",
+    "fecha": "15 de mayo, 2025",
+    "titulo": "SOCEMUNT obtiene 3 primeros lugares en Jornada Científica Regional Norte",
+    "resumen": "Estudiantes de Medicina UNT destacaron en la categoría Protocolos de Investigación con estudios sobre manejo clínico del dengue en Tumbes 2025.",
+    "url": "#",
+    "imagen": ""
+  },
+  {
+    "id": "n2",
+    "tag": "Convenios",
+    "fecha": "3 de abril, 2025",
+    "titulo": "UNT renueva convenio con Red Prestacional Rebagliati — ESSALUD Lima",
+    "resumen": "El acuerdo vigente hasta 2027 garantiza rotaciones de internado en el hospital de mayor complejidad tecnológica del Perú.",
+    "url": "#",
+    "imagen": ""
+  },
+  {
+    "id": "n3",
+    "tag": "Ciencia",
+    "fecha": "20 de febrero, 2025",
+    "titulo": "XIII Jornada Científica Local 2025: Plantas ancestrales y medicina complementaria",
+    "resumen": "SOCEMUNT organiza congreso híbrido de tres días con ponentes internacionales y concursos de investigación abiertos a ciencias de la salud.",
+    "url": "#",
+    "imagen": ""
+  }
+]

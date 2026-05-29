@@ -1,0 +1,58 @@
+[
+  {
+    "id": "jgz",
+    "grado": "Decano · Dr.",
+    "nombre": "José Gustavo González Zavala",
+    "dept": "Morfología Humana · Anatomía",
+    "foto": ""
+  },
+  {
+    "id": "lef",
+    "grado": "Director Escuela · Dr.",
+    "nombre": "Luis Edgardo Florián Zavaleta",
+    "dept": "Dirección Escuela de Medicina",
+    "foto": ""
+  },
+  {
+    "id": "laf",
+    "grado": "Dra.",
+    "nombre": "Lourdes Armas Fava",
+    "dept": "Ciencias Básicas · Genética Médica",
+    "foto": ""
+  },
+  {
+    "id": "jjs",
+    "grado": "Dr.",
+    "nombre": "José Jáuregui Sagástegui",
+    "dept": "Fisiología Humana · Neurofisiología",
+    "foto": ""
+  },
+  {
+    "id": "mnl",
+    "grado": "Dr.",
+    "nombre": "Manuel Núñez Llanos",
+    "dept": "Medicina Interna",
+    "foto": ""
+  },
+  {
+    "id": "vlt",
+    "grado": "Dr.",
+    "nombre": "Víctor Lau Torres",
+    "dept": "Cirugía · Cirugía General",
+    "foto": ""
+  },
+  {
+    "id": "rag",
+    "grado": "Dr.",
+    "nombre": "Ricardo Alarcón Gutiérrez",
+    "dept": "Ginecología y Obstetricia",
+    "foto": ""
+  },
+  {
+    "id": "mel",
+    "grado": "Dra.",
+    "nombre": "María Elena Luna Farro",
+    "dept": "Medicina Preventiva y Salud Pública",
+    "foto": ""
+  }
+]

@@ -1,0 +1,2054 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicina Humana — Facultad de Medicina · UNT</title>
+  <meta name="description"
+    content="Facultad de Medicina de la Universidad Nacional de Trujillo. Formando médicos íntegros desde 1956.">
+
+  <!-- Fuentes institucionales -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <style>
+    /* ═══════════════════════════════════════════════════════════════════
+       UNT — SISTEMA DE DISEÑO BASE (unt-base.css)
+       ═══════════════════════════════════════════════════════════════════ */
+
+    /* ─── TOKENS GLOBALES ────────────────────────────────────────────── */
+    :root {
+      /* Colores institucionales — NUNCA cambiar */
+      --unt-azul: #002F6C;
+      --unt-oro: #E8A800;
+
+      /* Color de acento — Medicina Humana (azul-teal) */
+      --acento: #0B6E8A;
+
+      /* Paleta neutral */
+      --negro: #111827;
+      --texto: #374151;
+      --sutil: #6B7280;
+      --borde: #E5E7EB;
+      --fondo-alt: #F9FAFB;
+      --blanco: #FFFFFF;
+
+      /* Tipografía */
+      --serif: 'Libre Baskerville', Georgia, serif;
+      --sans: 'IBM Plex Sans', system-ui, sans-serif;
+
+      /* Escala de espaciado (base 8px) */
+      --s1: 8px;
+      --s2: 16px;
+      --s3: 24px;
+      --s4: 32px;
+      --s5: 40px;
+      --s6: 48px;
+      --s7: 64px;
+      --s8: 96px;
+
+      /* Bordes y radios */
+      --radio-sm: 4px;
+      --radio-md: 8px;
+      --radio-lg: 12px;
+
+      /* Transiciones */
+      --trans: all 0.2s ease;
+    }
+
+    /* ─── RESET ────────────────────────────────────────────────────── */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--sans);
+      color: var(--texto);
+      background: var(--blanco);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* ─── UTILIDADES ───────────────────────────────────────────────── */
+    .contenedor {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 var(--s4);
+    }
+
+    .section-padded {
+      padding: var(--s8) 0;
+    }
+
+    .section-alt {
+      background: var(--fondo-alt);
+    }
+
+    .section-lead {
+      margin-top: var(--s2);
+      font-size: 15px;
+      color: var(--sutil);
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    .etiqueta-seccion {
+      font-family: var(--sans);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--acento);
+      display: flex;
+      align-items: center;
+      gap: var(--s2);
+      margin-bottom: var(--s2);
+    }
+
+    .etiqueta-seccion::before {
+      content: '';
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--unt-oro);
+      flex-shrink: 0;
+    }
+
+    .titulo-seccion {
+      font-family: var(--serif);
+      font-size: clamp(22px, 3vw, 32px);
+      font-weight: 700;
+      color: var(--unt-azul);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .divisor {
+      border: none;
+      border-top: 1px solid var(--borde);
+      margin: var(--s7) 0;
+    }
+
+    .btn-p {
+      display: inline-block;
+      background: var(--unt-oro);
+      color: var(--unt-azul);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 11px 24px;
+      border-radius: var(--radio-md);
+      border: 1.5px solid var(--unt-oro);
+      transition: var(--trans);
+      cursor: pointer;
+    }
+
+    .btn-p:hover {
+      background: white;
+      border-color: white;
+      color: var(--unt-azul);
+    }
+
+    .btn-s {
+      display: inline-block;
+      background: transparent;
+      color: white;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 11px 24px;
+      border-radius: var(--radio-md);
+      border: 1.5px solid rgba(255, 255, 255, 0.4);
+      transition: var(--trans);
+      cursor: pointer;
+    }
+
+    .btn-s:hover {
+      border-color: white;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* ─── BANDA ORO SUPERIOR ───────────────────────────────────────── */
+    .banda-oro {
+      height: 4px;
+      background: var(--unt-oro);
+    }
+
+    /* ─── BARRA INSTITUCIONAL ──────────────────────────────────────── */
+    .barra-inst {
+      background: var(--fondo-alt);
+      border-bottom: 1px solid var(--borde);
+      padding: var(--s1) var(--s4);
+    }
+
+    .barra-inst-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--sutil);
+    }
+
+    .barra-inst a {
+      color: var(--unt-azul);
+      font-weight: 500;
+    }
+
+    .barra-inst a:hover {
+      color: var(--acento);
+    }
+
+    .barra-inst .sep {
+      margin: 0 10px;
+      color: var(--borde);
+    }
+
+    .barra-contacto {
+      font-size: 12px;
+    }
+
+    /* ─── HEADER ───────────────────────────────────────────────────── */
+    .header {
+      background: var(--unt-azul);
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 var(--s4);
+      height: 64px;
+      display: flex;
+      align-items: center;
+      gap: var(--s3);
+    }
+
+    /* Isologo */
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: var(--s2);
+      flex-shrink: 0;
+    }
+
+    .logo-circulo {
+      width: 80px;
+      height: 80px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-circulo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+    }
+
+    .logo-info {
+      color: white;
+    }
+
+    .logo-info .uni {
+      font-size: 11px;
+      font-weight: 500;
+      opacity: 0.8;
+      display: block;
+      line-height: 1;
+    }
+
+    .logo-info .fac {
+      font-size: 13px;
+      font-weight: 600;
+      display: block;
+      line-height: 1;
+      margin-top: 2px;
+    }
+
+    .v-line {
+      width: 1px;
+      height: 32px;
+      background: rgba(255, 255, 255, 0.2);
+      flex-shrink: 0;
+    }
+
+    .header-programa {
+      color: white;
+      font-family: var(--serif);
+      font-size: 14px;
+      font-weight: 700;
+      flex: 1;
+    }
+
+    /* Navegación desktop */
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .nav-link {
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: var(--radio-sm);
+      transition: var(--trans);
+    }
+
+    .nav-link:hover,
+    .nav-link.activo {
+      color: white;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Menú hamburguesa */
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      margin-left: auto;
+    }
+
+    .nav-toggle span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: white;
+      border-radius: 2px;
+      transition: var(--trans);
+    }
+
+    /* Menú móvil */
+    .nav-mobile {
+      display: none;
+      flex-direction: column;
+      background: var(--unt-azul);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: var(--s2) var(--s4);
+      gap: 4px;
+    }
+
+    .nav-mobile .nav-link {
+      display: block;
+      padding: var(--s2) var(--s2);
+    }
+
+    .nav-mobile.open {
+      display: flex;
+    }
+
+    /* ─── HERO ─────────────────────────────────────────────────────── */
+    .section-hero {
+      padding: var(--s8) 0 var(--s7);
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--borde);
+    }
+
+    /* Fondo slideshow con crossfade */
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-bg img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: 0;
+      animation: heroFade 10s ease-in-out infinite;
+    }
+
+    /* La segunda imagen empieza a mitad del ciclo */
+    .hero-bg img:nth-child(2) {
+      animation-delay: 5s;
+    }
+
+    @keyframes heroFade {
+      0% {
+        opacity: 0;
+      }
+
+      8% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 1;
+      }
+
+      58% {
+        opacity: 0;
+      }
+
+      100% {
+        opacity: 0;
+      }
+    }
+
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg,
+          rgba(0, 47, 108, 0.85) 0%,
+          rgba(11, 110, 138, 0.78) 50%,
+          rgba(0, 47, 108, 0.87) 100%);
+      z-index: 1;
+    }
+
+    .section-hero .contenedor {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: var(--s7);
+      align-items: start;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.15);
+      color: var(--unt-oro);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: var(--s3);
+      border: 1px solid rgba(232, 168, 0, 0.35);
+      backdrop-filter: blur(6px);
+    }
+
+    .hero-titulo {
+      font-family: var(--serif);
+      font-size: clamp(32px, 5vw, 52px);
+      font-weight: 700;
+      color: var(--blanco);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: var(--s3);
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-titulo em {
+      font-style: italic;
+      color: var(--unt-oro);
+    }
+
+    .hero-descripcion {
+      font-size: 17px;
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.7;
+      max-width: 480px;
+      margin-bottom: var(--s5);
+      font-weight: 300;
+    }
+
+    .hero-acciones {
+      display: flex;
+      gap: var(--s2);
+      flex-wrap: wrap;
+    }
+
+    /* Panel stats hero */
+    .hero-stats {
+      border: 1px solid var(--borde);
+      border-radius: var(--radio-lg);
+      overflow: hidden;
+    }
+
+    .hero-stats-header {
+      background: var(--unt-azul);
+      padding: var(--s3) var(--s4);
+    }
+
+    .hero-stats-header p {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .hero-stats-header strong {
+      font-family: var(--serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: white;
+      display: block;
+      margin-top: 2px;
+    }
+
+    .stat-fila {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .stat-item {
+      padding: var(--s3) var(--s4);
+      border-right: 1px solid var(--borde);
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .stat-item:nth-child(even) {
+      border-right: none;
+    }
+
+    .stat-item:nth-last-child(-n+2) {
+      border-bottom: none;
+    }
+
+    .stat-num {
+      font-family: var(--serif);
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--unt-azul);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .stat-num sup {
+      font-size: 16px;
+      vertical-align: super;
+    }
+
+    .stat-lbl {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: white;
+    }
+
+    .stat-sub {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.8);
+      margin-top: 2px;
+    }
+
+    /* ─── MISIÓN Y VISIÓN ──────────────────────────────────────────── */
+    .mv-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--s4);
+      margin: var(--s5) 0;
+    }
+
+    .mv-card {
+      padding: var(--s5) var(--s4);
+      border: 1px solid var(--borde);
+      border-radius: var(--radio-md);
+      border-left: 3px solid var(--acento);
+    }
+
+    .mv-card h3 {
+      font-family: var(--sans);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--acento);
+      margin-bottom: var(--s2);
+    }
+
+    .mv-card p {
+      font-size: 15px;
+      color: var(--texto);
+      line-height: 1.75;
+    }
+
+    /* ─── OBJETIVOS ────────────────────────────────────────────────── */
+    .objetivos-label {
+      font-family: var(--sans);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--unt-azul);
+      margin-bottom: var(--s3);
+      padding-bottom: var(--s2);
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .obj-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--s1);
+    }
+
+    .obj-item {
+      display: flex;
+      gap: var(--s2);
+      align-items: flex-start;
+      padding: 14px;
+      border-radius: var(--radio-md);
+      transition: background 0.15s;
+    }
+
+    .obj-item:hover {
+      background: var(--fondo-alt);
+    }
+
+    .obj-num {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--unt-azul);
+      line-height: 1;
+      flex-shrink: 0;
+      width: 32px;
+      text-align: right;
+      margin-top: -2px;
+    }
+
+    .obj-txt {
+      font-size: 14px;
+      color: var(--texto);
+      line-height: 1.6;
+    }
+
+    /* ─── PLAN DE ESTUDIOS ─────────────────────────────────────────── */
+    .datos-clave {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--borde);
+      border: 1px solid var(--borde);
+      border-radius: var(--radio-md);
+      overflow: hidden;
+      margin: var(--s5) 0;
+    }
+
+    .dato {
+      background: var(--blanco);
+      padding: var(--s4) var(--s3);
+      text-align: center;
+    }
+
+    .dato-valor {
+      font-family: var(--serif);
+      font-size: 44px;
+      font-weight: 700;
+      color: var(--unt-azul);
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+
+    .dato-valor small {
+      font-size: 20px;
+      letter-spacing: 0;
+    }
+
+    .dato-etiqueta {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--sutil);
+      margin-top: var(--s1);
+    }
+
+    .dato-nota {
+      font-size: 12px;
+      color: var(--sutil);
+      margin-top: 3px;
+    }
+
+    .perfil-titulo {
+      font-family: var(--sans);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--sutil);
+      margin-bottom: var(--s3);
+      padding-bottom: var(--s2);
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .perfil-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--s4);
+      margin-bottom: var(--s5);
+    }
+
+    .perfil-item {
+      position: relative;
+      padding: var(--s4);
+      border-radius: var(--radio-md);
+      background: var(--blanco);
+      border: 1px solid var(--borde);
+      overflow: hidden;
+    }
+
+    .perfil-num-bg {
+      position: absolute;
+      right: 10px;
+      top: 0;
+      font-family: var(--serif);
+      font-size: 100px;
+      font-weight: 700;
+      color: var(--unt-azul);
+      opacity: 0.04;
+      line-height: 1;
+      user-select: none;
+      pointer-events: none;
+    }
+
+    .perfil-item h4 {
+      font-family: var(--serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--unt-azul);
+      line-height: 1.3;
+      margin-bottom: var(--s2);
+      position: relative;
+    }
+
+    .perfil-item h4::after {
+      content: '';
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--unt-oro);
+      margin-top: var(--s1);
+    }
+
+    .perfil-item p {
+      font-size: 14px;
+      color: var(--texto);
+      line-height: 1.65;
+      position: relative;
+    }
+
+    .link-descarga {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--unt-azul);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-bottom: 2px solid var(--unt-oro);
+      padding-bottom: 2px;
+      transition: color 0.2s;
+    }
+
+    .link-descarga:hover {
+      color: var(--acento);
+    }
+
+    /* ─── PLANA DOCENTE ────────────────────────────────────────────── */
+    .docentes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: var(--s3);
+      margin-top: var(--s5);
+    }
+
+    .docente-card {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--s2);
+      padding: var(--s3);
+      border: 1px solid var(--borde);
+      border-radius: var(--radio-md);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .docente-card:hover {
+      border-color: var(--acento);
+      background: #F0F9FF;
+    }
+
+    .docente-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      overflow: hidden;
+      background: var(--fondo-alt);
+      border: 1.5px solid var(--borde);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--serif);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--unt-azul);
+      flex-shrink: 0;
+    }
+
+    .docente-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .docente-info {
+      min-width: 0;
+    }
+
+    .docente-nombre {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--negro);
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .docente-grado {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--acento);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin: 2px 0;
+    }
+
+    .docente-dept {
+      font-size: 12px;
+      color: var(--sutil);
+      line-height: 1.4;
+    }
+
+    /* ─── NOTICIAS ─────────────────────────────────────────────────── */
+    .noticias-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: var(--s4);
+      margin-top: var(--s5);
+    }
+
+    .noticia {
+      background: var(--blanco);
+      border: 1px solid var(--borde);
+      border-radius: var(--radio-md);
+      overflow: hidden;
+      transition: border-color 0.2s;
+    }
+
+    .noticia:hover {
+      border-color: var(--acento);
+    }
+
+    .noticia-banda {
+      height: 4px;
+      background: var(--acento);
+    }
+
+    .noticia-img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .noticia-img-placeholder {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--fondo-alt);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      color: var(--borde);
+    }
+
+    .noticia-cuerpo {
+      padding: var(--s3) var(--s4);
+    }
+
+    .noticia-tag {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--acento);
+      margin-bottom: var(--s1);
+    }
+
+    .noticia-fecha {
+      font-size: 12px;
+      color: var(--sutil);
+      margin-bottom: var(--s1);
+    }
+
+    .noticia-titulo {
+      font-family: var(--serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--negro);
+      line-height: 1.4;
+      margin-bottom: var(--s2);
+    }
+
+    .noticia-resumen {
+      font-size: 14px;
+      color: var(--sutil);
+      line-height: 1.65;
+    }
+
+    .noticia-leer {
+      display: inline-block;
+      margin-top: var(--s3);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--unt-azul);
+      border-bottom: 1.5px solid var(--unt-oro);
+      padding-bottom: 1px;
+    }
+
+    /* ─── CONVENIOS ─────────────────────────────────────────────────── */
+    .convenios-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--s7);
+      align-items: start;
+      margin-bottom: var(--s6);
+    }
+
+    .convenios-texto p {
+      font-size: 15px;
+      color: var(--sutil);
+      line-height: 1.75;
+      margin-top: var(--s3);
+    }
+
+    .convenios-cifras {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--s3);
+    }
+
+    .cifra-item {
+      border-top: 2px solid var(--unt-oro);
+      padding-top: var(--s2);
+    }
+
+    .cifra-val {
+      font-family: var(--serif);
+      font-size: 48px;
+      font-weight: 700;
+      color: var(--unt-azul);
+      line-height: 1;
+    }
+
+    .cifra-lbl {
+      font-size: 13px;
+      color: var(--sutil);
+      margin-top: 4px;
+    }
+
+    /* Tabla responsive */
+    .tabla-wrapper {
+      overflow-x: auto;
+      border-radius: var(--radio-md);
+      border: 1px solid var(--borde);
+    }
+
+    .tabla-conv {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .tabla-conv thead th {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--sutil);
+      padding: var(--s2) var(--s3);
+      border-bottom: 2px solid var(--unt-azul);
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    .tabla-conv tbody td {
+      padding: var(--s2) var(--s3);
+      border-bottom: 1px solid var(--borde);
+      color: var(--texto);
+      vertical-align: middle;
+    }
+
+    .tabla-conv tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .tabla-conv tbody tr:hover td {
+      background: var(--fondo-alt);
+    }
+
+    .tabla-conv .entidad {
+      font-weight: 600;
+      color: var(--negro);
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 100px;
+    }
+
+    .pill-verde {
+      background: #DCFCE7;
+      color: #166534;
+    }
+
+    .pill-azul {
+      background: #DBEAFE;
+      color: #1E40AF;
+    }
+
+    .pill-rojo {
+      background: #FEE2E2;
+      color: #991B1B;
+    }
+
+    /* ─── HISTORIA ─────────────────────────────────────────────────── */
+    .historia-layout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: var(--s7);
+      margin-top: var(--s5);
+    }
+
+    .historia-intro p {
+      font-size: 15px;
+      color: var(--sutil);
+      line-height: 1.75;
+      margin-bottom: var(--s3);
+    }
+
+    .anio-fundacion {
+      font-family: var(--serif);
+      font-size: 96px;
+      font-weight: 700;
+      color: var(--unt-azul);
+      line-height: 0.85;
+      letter-spacing: -0.06em;
+      opacity: 0.12;
+      margin-bottom: var(--s2);
+    }
+
+    .anio-fundacion-real {
+      font-family: var(--serif);
+      font-size: 40px;
+      font-weight: 700;
+      color: var(--unt-azul);
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+
+    .anio-sub {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--sutil);
+      margin-top: 6px;
+    }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      padding-left: var(--s5);
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 6px;
+      bottom: 6px;
+      width: 1px;
+      background: var(--borde);
+    }
+
+    .tl-item {
+      display: grid;
+      grid-template-columns: 72px 1fr;
+      gap: var(--s3);
+      padding-bottom: var(--s4);
+      position: relative;
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+
+    .tl-item.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .tl-item::before {
+      content: '';
+      position: absolute;
+      left: calc(-1 * var(--s5));
+      top: 6px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--blanco);
+      border: 2px solid var(--unt-azul);
+    }
+
+    .tl-item.hito::before {
+      background: var(--unt-oro);
+      border-color: var(--unt-oro);
+    }
+
+    .tl-anio {
+      font-family: var(--serif);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--unt-azul);
+      text-align: right;
+      padding-right: var(--s2);
+      padding-top: 2px;
+    }
+
+    .tl-contenido h4 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--negro);
+      margin-bottom: 3px;
+    }
+
+    .tl-contenido p {
+      font-size: 13px;
+      color: var(--sutil);
+      line-height: 1.6;
+    }
+
+    /* ─── FOOTER ───────────────────────────────────────────────────── */
+    footer {
+      background: var(--negro);
+      color: rgba(255, 255, 255, 0.6);
+      padding: var(--s7) 0 var(--s4);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: var(--s6);
+      margin-bottom: var(--s6);
+    }
+
+    .footer-logo-text {
+      font-family: var(--serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: white;
+      margin-bottom: var(--s1);
+    }
+
+    .footer-logo-sub {
+      font-size: 12px;
+      color: var(--unt-oro);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: var(--s3);
+    }
+
+    .footer-desc {
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    footer h5 {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(255, 255, 255, 0.4);
+      margin-bottom: var(--s3);
+      padding-bottom: var(--s2);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    footer ul {
+      list-style: none;
+    }
+
+    footer ul li {
+      margin-bottom: var(--s1);
+      font-size: 14px;
+    }
+
+    footer ul li a {
+      color: rgba(255, 255, 255, 0.6);
+      transition: color 0.2s;
+    }
+
+    footer ul li a:hover {
+      color: white;
+    }
+
+    .footer-contacto p {
+      font-size: 14px;
+      margin-bottom: var(--s1);
+    }
+
+    .footer-bottom {
+      padding-top: var(--s4);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.3);
+      flex-wrap: wrap;
+      gap: var(--s2);
+    }
+
+    .footer-bottom a {
+      color: var(--unt-oro);
+    }
+
+    /* ─── RESPONSIVE ───────────────────────────────────────────────── */
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-stats {
+        display: none;
+      }
+
+      .historia-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .nav {
+        display: none;
+      }
+
+      .nav-toggle {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 720px) {
+
+      .mv-grid,
+      .obj-grid,
+      .perfil-grid,
+      .noticias-layout,
+      .convenios-intro {
+        grid-template-columns: 1fr;
+      }
+
+      .datos-clave {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .datos-clave {
+        grid-template-columns: 1fr;
+      }
+
+      .barra-inst {
+        display: none;
+      }
+
+      .contenedor {
+        padding: 0 var(--s3);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ═══ BANDA DORADA SUPERIOR ═══ -->
+  <div class="banda-oro" aria-hidden="true"></div>
+
+  <!-- ═══ BARRA INSTITUCIONAL ═══ -->
+  <div class="barra-inst">
+    <div class="barra-inst-inner">
+      <div>
+        <a href="https://www.unitru.edu.pe">Universidad Nacional de Trujillo</a>
+        <span class="sep" aria-hidden="true">|</span>
+        <a href="#">Portal Estudiantil</a>
+        <span class="sep" aria-hidden="true">|</span>
+        <a href="#">Admisión 2025</a>
+      </div>
+      <div class="barra-contacto">
+        📧 <a href="mailto:facmed@unitru.edu.pe">facmed@unitru.edu.pe</a>
+        &nbsp;·&nbsp;
+        📞 (044) 47-842
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ HEADER STICKY ═══ -->
+  <header class="header" id="site-header">
+    <div class="header-inner">
+
+      <!-- Isologo UNT -->
+      <a href="index.html" class="logo" aria-label="Inicio — Facultad de Medicina UNT">
+        <div class="logo-circulo" aria-hidden="true"><img src="Universidad_Nacional_de_Trujillo.png.png"
+            alt="Escudo UNT"></div>
+        <div class="logo-info">
+          <span class="uni">Universidad Nacional de Trujillo</span>
+          <span class="fac">Facultad de Medicina</span>
+        </div>
+      </a>
+
+      <div class="v-line" aria-hidden="true"></div>
+      <span class="header-programa">Medicina Humana</span>
+
+      <!-- Navegación principal -->
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link activo">Inicio</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#plan" class="nav-link">Plan de Estudios</a>
+        <a href="#plana-docente" class="nav-link">Plana Docente</a>
+        <a href="#noticias" class="nav-link">Noticias</a>
+        <a href="#convenios" class="nav-link">Convenios</a>
+        <a href="#historia" class="nav-link">Historia</a>
+      </nav>
+
+      <!-- Menú hamburguesa (móvil) -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Menú móvil desplegable -->
+    <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+      <a href="#inicio" class="nav-link">Inicio</a>
+      <a href="#nosotros" class="nav-link">Nosotros</a>
+      <a href="#plan" class="nav-link">Plan de Estudios</a>
+      <a href="#plana-docente" class="nav-link">Plana Docente</a>
+      <a href="#noticias" class="nav-link">Noticias</a>
+      <a href="#convenios" class="nav-link">Convenios</a>
+      <a href="#historia" class="nav-link">Historia</a>
+    </div>
+  </header>
+
+
+  <!-- ═══════════ 01 · INICIO / HERO ═══════════ -->
+  <section id="inicio" class="section-hero">
+    <!-- Fondo slideshow -->
+    <div class="hero-bg">
+      <img src="fachada medicina.jpg.jpg" alt="Fachada Facultad de Medicina UNT">
+      <img src="med.jpg.jpg" alt="Edificio Medicina UNT">
+    </div>
+    <div class="contenedor">
+      <div class="hero-grid">
+
+        <!-- Texto principal -->
+        <div class="hero-texto">
+          <div class="hero-badge">⚕ Programa Acreditado · CAFME</div>
+          <h1 class="hero-titulo">
+            Formando médicos<br>para el <em>Perú del futuro</em>
+          </h1>
+          <p class="hero-descripcion">
+            Más de 68 años de excelencia académica, práctica clínica intensiva
+            y compromiso con la salud pública de La Libertad y el norte del país.
+          </p>
+          <div class="hero-acciones">
+            <a href="#plan" class="btn-p">Ver Plan de Estudios</a>
+            <a href="#nosotros" class="btn-s">Conoce el programa →</a>
+          </div>
+        </div>
+
+        <!-- Panel de estadísticas -->
+        <aside class="hero-stats" aria-label="Estadísticas del programa">
+          <div class="hero-stats-header">
+            <p>Programa Académico</p>
+            <strong>Medicina Humana — UNT</strong>
+          </div>
+          <div class="stat-fila">
+            <div class="stat-item">
+              <div class="stat-num">7</div>
+              <div class="stat-lbl">Años de duración</div>
+              <div class="stat-sub">14 semestres</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">260</div>
+              <div class="stat-lbl">Total créditos</div>
+              <div class="stat-sub">Oblig. + electivos</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">8</div>
+              <div class="stat-lbl">Convenios activos</div>
+              <div class="stat-sub">2 internacionales</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">30<sup>+</sup></div>
+              <div class="stat-lbl">Especialidades</div>
+              <div class="stat-sub">Posgrado residentado</div>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ 02 · NOSOTROS ═══════════ -->
+  <section id="nosotros" class="section-padded">
+    <div class="contenedor">
+      <div class="etiqueta-seccion">La Escuela</div>
+      <h2 class="titulo-seccion">Quiénes somos</h2>
+
+      <!-- Misión y Visión -->
+      <div class="mv-grid">
+        <div class="mv-card">
+          <h3>Misión</h3>
+          <p>Formar médicos íntegros, competentes e innovadores con sólida base científica, ética y humanística, capaces
+            de actuar con un enfoque integral sobre la persona, la familia y la comunidad, sustentados en principios de
+            equidad y mejora continua.</p>
+        </div>
+        <div class="mv-card">
+          <h3>Visión 2030</h3>
+          <p>Ser líder nacional y referente internacional en formación médica, investigación aplicada e innovación en
+            salud, con egresados que impactan directamente en la mejora de los sistemas de salud regionales y
+            nacionales.</p>
+        </div>
+      </div>
+
+      <!-- Objetivos académicos -->
+      <div class="objetivos-label">Objetivos Académicos</div>
+      <div class="obj-grid">
+        <div class="obj-item">
+          <div class="obj-num" aria-hidden="true">01</div>
+          <div class="obj-txt">Formar profesionales con dominio de las ciencias biomédicas básicas y clínicas, aplicando
+            el método científico en su práctica.</div>
+        </div>
+        <div class="obj-item">
+          <div class="obj-num" aria-hidden="true">02</div>
+          <div class="obj-txt">Desarrollar competencias en salud pública y gestión comunitaria para responder a las
+            necesidades sanitarias regionales.</div>
+        </div>
+        <div class="obj-item">
+          <div class="obj-num" aria-hidden="true">03</div>
+          <div class="obj-txt">Fortalecer la capacidad investigadora desde los primeros ciclos, garantizando titulación
+            por tesis al 100% de egresados.</div>
+        </div>
+        <div class="obj-item">
+          <div class="obj-num" aria-hidden="true">04</div>
+          <div class="obj-txt">Integrar principios éticos y bioéticos en la práctica clínica y en la relación
+            médico-paciente desde el primer año.</div>
+        </div>
+        <div class="obj-item">
+          <div class="obj-num" aria-hidden="true">05</div>
+          <div class="obj-txt">Promover dominio de TICs, medicina basada en evidencia e idioma inglés como herramientas
+            del médico moderno.</div>
+        </div>
+        <div class="obj-item">
+          <div class="obj-num" aria-hidden="true">06</div>
+          <div class="obj-txt">Vincular la formación con práctica hospitalaria en redes de alta complejidad desde el
+            tercer año de carrera.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ 03 · PLAN DE ESTUDIOS ═══════════ -->
+  <section id="plan" class="section-padded section-alt">
+    <div class="contenedor">
+      <div class="etiqueta-seccion">Currículo 2018 v3.0</div>
+      <h2 class="titulo-seccion">Plan de Estudios</h2>
+
+      <!-- Datos clave -->
+      <div class="datos-clave" role="list" aria-label="Datos del plan de estudios">
+        <div class="dato" role="listitem">
+          <div class="dato-valor">7</div>
+          <div class="dato-etiqueta">Años de duración</div>
+          <div class="dato-nota">14 semestres académicos</div>
+        </div>
+        <div class="dato" role="listitem">
+          <div class="dato-valor">14</div>
+          <div class="dato-etiqueta">Ciclos</div>
+          <div class="dato-nota">Incluye internado médico</div>
+        </div>
+        <div class="dato" role="listitem">
+          <div class="dato-valor">260</div>
+          <div class="dato-etiqueta">Total de créditos</div>
+          <div class="dato-nota">Obligatorios + Electivos</div>
+        </div>
+        <div class="dato" role="listitem">
+          <div class="dato-valor">100<small>%</small></div>
+          <div class="dato-etiqueta">Titulados por tesis</div>
+          <div class="dato-nota">Bachiller + Médico Cirujano</div>
+        </div>
+      </div>
+
+      <!-- Perfil del egresado -->
+      <div class="perfil-titulo">Perfil del Egresado</div>
+      <div class="perfil-grid">
+        <div class="perfil-item">
+          <div class="perfil-num-bg" aria-hidden="true">1</div>
+          <h4>Atención Clínica y Quirúrgica</h4>
+          <p>Ejecuta diagnósticos precisos basados en evidencia, tratamientos oportunos y procedimientos de emergencia,
+            con dominio de los sistemas de referencia en todos los niveles de complejidad hospitalaria.</p>
+        </div>
+        <div class="perfil-item">
+          <div class="perfil-num-bg" aria-hidden="true">2</div>
+          <h4>Salud Pública y Gestión Comunitaria</h4>
+          <p>Gestiona recursos de salud alineados a políticas nacionales, diseña intervenciones de promoción y
+            prevención e interviene en la comunidad desde los primeros ciclos de formación.</p>
+        </div>
+        <div class="perfil-item">
+          <div class="perfil-num-bg" aria-hidden="true">3</div>
+          <h4>Investigación y Tecnología Médica</h4>
+          <p>Identifica problemas clínicos, revisa literatura científica en bases internacionales y diseña proyectos de
+            investigación aplicados para mejorar la práctica médica.</p>
+        </div>
+      </div>
+
+      <a href="#" class="link-descarga">↓ Descargar Malla Curricular 2018 (PDF)</a>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ 04 · PLANA DOCENTE ═══════════ -->
+  <section id="plana-docente" class="section-padded">
+    <div class="contenedor">
+      <div class="etiqueta-seccion">Cuerpo Académico</div>
+      <h2 class="titulo-seccion">Plana Docente</h2>
+      <p class="section-lead">
+        Docentes especializados que combinan la excelencia académica con la práctica clínica activa en los principales
+        hospitales de La Libertad.
+      </p>
+
+      <div class="docentes-grid" id="docentes-grid">
+        <!-- Renderizado por JS -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ 05 · NOTICIAS ═══════════ -->
+  <section id="noticias" class="section-padded section-alt">
+    <div class="contenedor">
+      <div class="etiqueta-seccion">Actualidad</div>
+      <h2 class="titulo-seccion">Últimas Noticias</h2>
+
+      <div class="noticias-layout" id="noticias-grid">
+        <!-- Renderizado por JS -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ 06 · CONVENIOS ═══════════ -->
+  <section id="convenios" class="section-padded">
+    <div class="contenedor">
+
+      <div class="convenios-intro">
+        <div class="convenios-texto">
+          <div class="etiqueta-seccion">Alianzas Estratégicas</div>
+          <h2 class="titulo-seccion">Convenios Docente-Asistenciales</h2>
+          <p>Red de hospitales y centros de salud donde nuestros estudiantes realizan prácticas clínicas supervisadas,
+            con cobertura local, nacional e internacional.</p>
+        </div>
+        <div class="convenios-cifras">
+          <div class="cifra-item">
+            <div class="cifra-val">8</div>
+            <div class="cifra-lbl">Convenios vigentes</div>
+          </div>
+          <div class="cifra-item">
+            <div class="cifra-val">2</div>
+            <div class="cifra-lbl">Internacionales</div>
+          </div>
+          <div class="cifra-item">
+            <div class="cifra-val">6</div>
+            <div class="cifra-lbl">Nacionales</div>
+          </div>
+          <div class="cifra-item">
+            <div class="cifra-val">2027</div>
+            <div class="cifra-lbl">Vigencia principal</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabla-wrapper" role="region" aria-label="Tabla de convenios" tabindex="0">
+        <table class="tabla-conv" id="convenios-tabla">
+          <thead>
+            <tr>
+              <th scope="col">Entidad de Salud</th>
+              <th scope="col">Tipo</th>
+              <th scope="col">Resolución</th>
+              <th scope="col">Alcance</th>
+              <th scope="col">Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Renderizado por JS -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ 07 · HISTORIA ═══════════ -->
+  <section id="historia" class="section-padded section-alt">
+    <div class="contenedor">
+      <div class="etiqueta-seccion">Trayectoria Institucional</div>
+      <h2 class="titulo-seccion">Historia de la Facultad</h2>
+
+      <div class="historia-layout">
+        <div class="historia-intro">
+          <div class="anio-fundacion" aria-hidden="true">1956</div>
+          <div class="anio-fundacion-real">1956</div>
+          <div class="anio-sub">Año de fundación</div>
+          <p>Casi siete décadas formando los médicos que cuidan la salud del norte del Perú. La Facultad nació de la
+            visión de una región que merecía su propia escuela médica.</p>
+          <p>Primera facultad del norte del país en lograr la acreditación CAFME en el año 2002.</p>
+        </div>
+
+        <div class="timeline" id="timeline" role="list" aria-label="Línea de tiempo histórica">
+          <!-- Renderizado por JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer>
+    <div class="contenedor">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo-text">Medicina Humana</div>
+          <div class="footer-logo-sub">Universidad Nacional de Trujillo</div>
+          <p class="footer-desc">Formando médicos íntegros y competentes para el servicio de la salud regional y
+            nacional desde 1956.</p>
+        </div>
+        <div>
+          <h5>Navegación</h5>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#plan">Plan de Estudios</a></li>
+            <li><a href="#plana-docente">Plana Docente</a></li>
+            <li><a href="#noticias">Noticias</a></li>
+            <li><a href="#convenios">Convenios</a></li>
+            <li><a href="#historia">Historia</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Académico</h5>
+          <ul>
+            <li><a href="#">Malla Curricular (PDF)</a></li>
+            <li><a href="#">Sílabos</a></li>
+            <li><a href="#">Perfil del Egresado</a></li>
+            <li><a href="#">Posgrado / USE</a></li>
+            <li><a href="#">Cronograma de Horarios</a></li>
+            <li><a href="#">Grado y Título</a></li>
+          </ul>
+        </div>
+        <div class="footer-contacto">
+          <h5>Contacto</h5>
+          <p>📍 Jr. Salaverry N° 545, Trujillo</p>
+          <p>📞 (044) 47-842</p>
+          <p>📧 <a href="mailto:facmed@unitru.edu.pe">facmed@unitru.edu.pe</a></p>
+          <p>🌐 <a href="https://facmed.unitru.edu.pe">facmed.unitru.edu.pe</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Universidad Nacional de Trujillo · Facultad de Medicina Humana</span>
+        <span>
+          <a href="#">Transparencia</a> ·
+          <a href="https://www.unitru.edu.pe">Portal UNT</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════ JAVASCRIPT (todo unificado) ═══════════ -->
+  <script>
+    // ════════════════════════════════════════════════════════════════
+    // DATOS EMBEBIDOS (antes en archivos JSON separados)
+    // ════════════════════════════════════════════════════════════════
+
+    const docentes = [
+      {
+        "id": "jgz",
+        "grado": "Decano · Dr.",
+        "nombre": "José Gustavo González Zavala",
+        "dept": "Morfología Humana · Anatomía",
+        "foto": ""
+      },
+      {
+        "id": "lef",
+        "grado": "Director Escuela · Dr.",
+        "nombre": "Luis Edgardo Florián Zavaleta",
+        "dept": "Dirección Escuela de Medicina",
+        "foto": ""
+      },
+      {
+        "id": "laf",
+        "grado": "Dra.",
+        "nombre": "Lourdes Armas Fava",
+        "dept": "Ciencias Básicas · Genética Médica",
+        "foto": ""
+      },
+      {
+        "id": "jjs",
+        "grado": "Dr.",
+        "nombre": "José Jáuregui Sagástegui",
+        "dept": "Fisiología Humana · Neurofisiología",
+        "foto": ""
+      },
+      {
+        "id": "mnl",
+        "grado": "Dr.",
+        "nombre": "Manuel Núñez Llanos",
+        "dept": "Medicina Interna",
+        "foto": ""
+      },
+      {
+        "id": "vlt",
+        "grado": "Dr.",
+        "nombre": "Víctor Lau Torres",
+        "dept": "Cirugía · Cirugía General",
+        "foto": ""
+      },
+      {
+        "id": "rag",
+        "grado": "Dr.",
+        "nombre": "Ricardo Alarcón Gutiérrez",
+        "dept": "Ginecología y Obstetricia",
+        "foto": ""
+      },
+      {
+        "id": "mel",
+        "grado": "Dra.",
+        "nombre": "María Elena Luna Farro",
+        "dept": "Medicina Preventiva y Salud Pública",
+        "foto": ""
+      }
+    ];
+
+    const noticias = [
+      {
+        "id": "n1",
+        "tag": "Investigación",
+        "fecha": "15 de mayo, 2025",
+        "titulo": "SOCEMUNT obtiene 3 primeros lugares en Jornada Científica Regional Norte",
+        "resumen": "Estudiantes de Medicina UNT destacaron en la categoría Protocolos de Investigación con estudios sobre manejo clínico del dengue en Tumbes 2025.",
+        "url": "#",
+        "imagen": ""
+      },
+      {
+        "id": "n2",
+        "tag": "Convenios",
+        "fecha": "3 de abril, 2025",
+        "titulo": "UNT renueva convenio con Red Prestacional Rebagliati — ESSALUD Lima",
+        "resumen": "El acuerdo vigente hasta 2027 garantiza rotaciones de internado en el hospital de mayor complejidad tecnológica del Perú.",
+        "url": "#",
+        "imagen": ""
+      },
+      {
+        "id": "n3",
+        "tag": "Ciencia",
+        "fecha": "20 de febrero, 2025",
+        "titulo": "XIII Jornada Científica Local 2025: Plantas ancestrales y medicina complementaria",
+        "resumen": "SOCEMUNT organiza congreso híbrido de tres días con ponentes internacionales y concursos de investigación abiertos a ciencias de la salud.",
+        "url": "#",
+        "imagen": ""
+      }
+    ];
+
+    const convenios = [
+      {
+        "entidad": "Hospital Regional Docente de Trujillo — MINSA",
+        "tipo": "Convenio Específico",
+        "resolucion": "RCU N° 161-2024",
+        "alcance": "Nacional",
+        "estado": "Vigente"
+      },
+      {
+        "entidad": "Instituto Regional de Oftalmología — IRO",
+        "tipo": "Convenio Específico",
+        "resolucion": "RCU N° 463-2024",
+        "alcance": "Nacional",
+        "estado": "Vigente"
+      },
+      {
+        "entidad": "Red de Salud de Trujillo — MINSA",
+        "tipo": "Convenio Específico",
+        "resolucion": "RCU N° 160-2024",
+        "alcance": "Nacional",
+        "estado": "Vigente"
+      },
+      {
+        "entidad": "Red Prestacional Rebagliati — ESSALUD Lima",
+        "tipo": "Convenio Específico",
+        "resolucion": "RCU N° 176-2023",
+        "alcance": "Nacional",
+        "estado": "Vigente"
+      },
+      {
+        "entidad": "Red Prestacional Almenara — ESSALUD Lima",
+        "tipo": "Convenio Específico",
+        "resolucion": "RCU N° 219-2023",
+        "alcance": "Nacional",
+        "estado": "Vigente"
+      },
+      {
+        "entidad": "Sea Mar Community Health Centers",
+        "tipo": "Convenio Internacional",
+        "resolucion": "RCU N° 051-2024",
+        "alcance": "EE.UU.",
+        "estado": "Vigente"
+      },
+      {
+        "entidad": "Universidad Iberoamericana — UNIBE",
+        "tipo": "Memorando de Acuerdo",
+        "resolucion": "RCU N° 189-2022",
+        "alcance": "Costa Rica",
+        "estado": "Vigente"
+      }
+    ];
+
+    const historia = [
+      { "anio": "1956", "titulo": "Fundación de la Facultad de Medicina", "texto": "Creada por Ley N° 12502. Primera escuela de medicina del norte del Perú.", "hito": true },
+      { "anio": "1957", "titulo": "Primera promoción ingresante", "texto": "32 estudiantes conformaron la primera cohorte de Medicina Humana.", "hito": false },
+      { "anio": "1963", "titulo": "Primeros egresados", "texto": "Se gradúa la primera promoción de médicos cirujanos de la UNT.", "hito": true },
+      { "anio": "1975", "titulo": "Creación del Hospital Docente", "texto": "Se establece el Hospital Regional Docente como sede principal de prácticas clínicas.", "hito": false },
+      { "anio": "1990", "titulo": "Programa de Residentado Médico", "texto": "Inicio del programa de segunda especialización en diversas ramas de la medicina.", "hito": false },
+      { "anio": "2002", "titulo": "Primera Acreditación CAFME", "texto": "Primera facultad de medicina del norte del Perú en obtener la acreditación nacional CAFME.", "hito": true },
+      { "anio": "2010", "titulo": "Nuevo plan curricular basado en competencias", "texto": "Rediseño del currículo para incorporar enfoque por competencias y medicina basada en evidencia.", "hito": false },
+      { "anio": "2018", "titulo": "Currículo 2018 v3.0", "texto": "Actualización con énfasis en investigación, TICs y salud pública comunitaria.", "hito": true },
+      { "anio": "2024", "titulo": "Expansión de convenios internacionales", "texto": "Se firman convenios con instituciones en EE.UU. y Costa Rica para rotaciones y cooperación académica.", "hito": false }
+    ];
+
+
+    // ════════════════════════════════════════════════════════════════
+    // RENDERIZADO DE SECCIONES DINÁMICAS
+    // ════════════════════════════════════════════════════════════════
+
+    // --- Docentes ---
+    (function renderDocentes() {
+      const grid = document.getElementById('docentes-grid');
+      if (!grid) return;
+
+      grid.innerHTML = docentes.map(d => {
+        const iniciales = d.nombre.split(' ').map(p => p[0]).filter((_, i, a) => i === 0 || i === a.length - 1).join('');
+        const avatarContent = d.foto
+          ? `<img src="${d.foto}" alt="${d.nombre}">`
+          : iniciales;
+
+        return `
+        <div class="docente-card">
+          <div class="docente-avatar">${avatarContent}</div>
+          <div class="docente-info">
+            <div class="docente-nombre" title="${d.nombre}">${d.nombre}</div>
+            <div class="docente-grado">${d.grado}</div>
+            <div class="docente-dept">${d.dept}</div>
+          </div>
+        </div>
+      `;
+      }).join('');
+    })();
+
+    // --- Noticias ---
+    (function renderNoticias() {
+      const grid = document.getElementById('noticias-grid');
+      if (!grid) return;
+
+      grid.innerHTML = noticias.map(n => {
+        const imgHTML = n.imagen
+          ? `<img class="noticia-img" src="${n.imagen}" alt="${n.titulo}">`
+          : `<div class="noticia-img-placeholder">📰</div>`;
+
+        return `
+        <article class="noticia">
+          <div class="noticia-banda"></div>
+          ${imgHTML}
+          <div class="noticia-cuerpo">
+            <div class="noticia-tag">${n.tag}</div>
+            <div class="noticia-fecha">${n.fecha}</div>
+            <h3 class="noticia-titulo">${n.titulo}</h3>
+            <p class="noticia-resumen">${n.resumen}</p>
+            <a href="${n.url}" class="noticia-leer">Leer más →</a>
+          </div>
+        </article>
+      `;
+      }).join('');
+    })();
+
+    // --- Convenios ---
+    (function renderConvenios() {
+      const tbody = document.querySelector('#convenios-tabla tbody');
+      if (!tbody) return;
+
+      tbody.innerHTML = convenios.map(c => {
+        let pillClass = 'pill-verde';
+        if (c.estado === 'En Trámite') pillClass = 'pill-azul';
+        else if (c.estado === 'Vencido') pillClass = 'pill-rojo';
+
+        return `
+        <tr>
+          <td class="entidad">${c.entidad}</td>
+          <td>${c.tipo}</td>
+          <td>${c.resolucion}</td>
+          <td>${c.alcance}</td>
+          <td><span class="pill ${pillClass}">${c.estado}</span></td>
+        </tr>
+      `;
+      }).join('');
+    })();
+
+    // --- Historia / Timeline ---
+    (function renderHistoria() {
+      const timeline = document.getElementById('timeline');
+      if (!timeline) return;
+
+      timeline.innerHTML = historia.map(h => `
+      <div class="tl-item ${h.hito ? 'hito' : ''}" role="listitem">
+        <div class="tl-anio">${h.anio}</div>
+        <div class="tl-contenido">
+          <h4>${h.titulo}</h4>
+          <p>${h.texto}</p>
+        </div>
+      </div>
+    `).join('');
+
+      // Animación con IntersectionObserver
+      const items = timeline.querySelectorAll('.tl-item');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.15 });
+
+        items.forEach(item => observer.observe(item));
+      } else {
+        items.forEach(item => item.classList.add('visible'));
+      }
+    })();
+
+
+    // ════════════════════════════════════════════════════════════════
+    // INTERACTIVIDAD
+    // ════════════════════════════════════════════════════════════════
+
+    // --- Menú hamburguesa ---
+    (function initNav() {
+      const toggle = document.getElementById('nav-toggle');
+      const mobile = document.getElementById('nav-mobile');
+      if (!toggle || !mobile) return;
+
+      toggle.addEventListener('click', () => {
+        const isOpen = mobile.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', isOpen);
+        mobile.setAttribute('aria-hidden', !isOpen);
+      });
+
+      // Cerrar al hacer click en un link
+      mobile.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobile.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+          mobile.setAttribute('aria-hidden', 'true');
+        });
+      });
+    })();
+
+    // --- Highlight del nav-link activo según scroll ---
+    (function initScrollSpy() {
+      const sections = document.querySelectorAll('section[id]');
+      const navLinks = document.querySelectorAll('.nav .nav-link');
+
+      if (!sections.length || !navLinks.length) return;
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            navLinks.forEach(link => {
+              link.classList.toggle('activo', link.getAttribute('href') === '#' + id);
+            });
+          }
+        });
+      }, { rootMargin: '-40% 0px -60% 0px' });
+
+      sections.forEach(section => observer.observe(section));
+    })();
+  </script>
+
+</body>
+
+</html>
